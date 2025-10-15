@@ -1,0 +1,11 @@
+{
+  "name": "collaborative-whiteboard",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:client": "npm run dev --prefix apps/client",
+    "dev:server": "npm run dev --prefix apps/server",
+    "build:client": "npm run build --prefix apps/client",
+    "start:server": "npm run start --prefix apps/server"
+  }
+}
